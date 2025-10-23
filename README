@@ -1,0 +1,52 @@
+-- Disclaimer --
+This project was created with the intention of actively building foundational experience in Python-based data analysis workflows. It served as a practical opportunity to explore dataset inspection, visualization, and preprocessing techniques using widely adopted libraries such as pandas, NumPy, Matplotlib, and Seaborn.
+
+
+Task 1 – Dataset Structure Analysis
+
+The initial step consisted of inspecting the structure of the Titanic dataset. The analysis included determining the number of rows and columns, the data types for each feature, the number of missing values per column, and checking for the presence of duplicate records.
+
+
+Task 2 – Percentage-Based Demographic and Survival Analysis
+
+I computed the survival rate distribution (survived vs non-survived), as well as the percentage distribution of passengers by ticket class (Pclass) and gender (Sex). The results were then visualized using an appropriate statistical chart to better support interpretation.
+
+
+Task 3 – Numerical Feature Distribution (Histograms)
+
+For each numerical feature in the dataset, I generated histograms in order to visualize the frequency distribution and identify potential patterns or irregularities in the data.
+
+
+Task 4 – Missing Values Analysis
+
+I identified the columns containing missing data and computed both the absolute count and proportional percentage of missing values per column. Additionally, I evaluated the distribution of missing values with respect to the Survived classes.
+
+
+Task 5 – Age Group Categorization and Visualization
+
+The passengers were categorized into four predefined age intervals: [0–20], [21–40], [41–60], and [61–max]. I added a new feature representing the corresponding age group index for each record, and visualized the distribution of passengers across these categories.
+
+
+Task 6 – Male Survival Rate by Age Category
+
+For each of the four age categories defined previously, I calculated how many male passengers survived. The survival trends were represented in a dedicated visualization to highlight how age influences male survival probability.
+
+
+Task 7 – Children vs Adults Survival Analysis
+
+Children were defined as passengers under 18 years old. I determined the percentage of children on board and generated a comparative visualization of the survival rate between children and adults.
+
+
+Task 8 – Missing Data Imputation
+
+Missing values were replaced using class-based aggregation metrics. For numerical features, the mean value of the corresponding passenger class (e.g., same Pclass + similar survival status) was used. For categorical features, the most frequent value within the corresponding class was selected.
+
+
+Task 9 – Title and Gender Consistency Check
+
+From the Name column, I extracted courtesy titles (e.g., Mr., Mrs., Don, etc.) and verified their consistency with the passenger's recorded gender. I then visualized the title distribution across the dataset.
+
+
+Task 10 – Fare, Class and Survival Correlation Exploration
+
+I investigated whether traveling alone (having no relatives on board) impacted survival chances, using histogram-based analysis. Additionally, I explored the relationship between fare, passenger class, and survival status for the first 100 entries using a Seaborn catplot (with kind='swarm' for detail-level visualization).
